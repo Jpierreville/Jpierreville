@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**Jpierreville/Jpierreville** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Jameson Pierreville
 
-Here are some ideas to get you started:
+**Agroéconomiste | Data Science & IA | Data Analytics**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## À propos
+
+Agroéconomiste de formation, avec une formation complémentaire en Data Science et Mathématiques pour l'intelligence artificielle.
+## Compétences techniques
+
+- Programmation : Python
+- Analyse de données : Pandas, NumPy
+- Machine Learning : Scikit-learn
+- Visualisation : Matplotlib, Seaborn
+- Environnements et outils : Jupyter Notebook, Git, GitHub
+
+## Projets académiques
+
+- [Analyse territoriale de l'inclusion financière en Haïti](https://github.com/Jpierreville/Inclusion_financiere_Haiti)
+
+## Publications et contributions
+
+### AyitiStats
+
+- [Jeunesse et personnes âgées en Haïti](LIEN_AYITISTATS) — Analyse de la structure démographique et des ratios de dépendance en Haïti.
